@@ -1,0 +1,5 @@
+plugin.description: Adds a configurable Hit & Run timer column and status filter. Configurable per tracker with a selection of rules.
+plugin.author:
+plugin.version: 1.0
+rtorrent.need: 0
+plugin.help:
